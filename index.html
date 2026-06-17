@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Casamento - Lucas & Isabelle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="invitation-container">
+        <!-- Floral decorations -->
+        <div class="floral-top-left"></div>
+        <div class="floral-bottom-right"></div>
+        <div class="floral-image-top"></div>
+        <div class="floral-image-bottom"></div>
+        
+        <header>
+            <p class="verse">"Tudo crê, tudo espera e tudo suporta"</p>
+            <p class="subtitle">NOSSO CASAMENTO</p>
+            <h1 class="names">Lucas & Isabelle</h1>
+        </header>
+
+        <section class="invitation-text">
+            <p>COM A BENÇÃO DE DEUS E NOSSOS PAIS CONVIDAMOS VOCÊ PARA A CELEBRAÇÃO DO NOSSO CASAMENTO</p>
+        </section>
+
+        <section class="date-venue">
+            <div class="date-block">
+                <p class="day-of-week">S E X T A</p>
+                <h2 class="date">20 DE NOVEMBRO DE 2026</h2>
+            </div>
+            
+            <div class="venue-block">
+                <p>CAPELA CRISTO RESSUCITADO</p>
+                <p>AV.PUEBLA, S/N - 4 ETAPA DO JOSÉ WALTER</p>
+                <p>JOSÉ WALTER - FORTALEZA</p>
+            </div>
+        </section>
+
+        <section class="countdown-section">
+            <p class="countdown-title">Contagem regressiva</p>
+            <div class="countdown-display" id="countdown">
+                <div class="time-box">
+                    <span class="number" id="days">00</span>
+                    <span class="label">DIAS</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-box">
+                    <span class="number" id="hours">00</span>
+                    <span class="label">HORAS</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-box">
+                    <span class="number" id="minutes">00</span>
+                    <span class="label">MINUTOS</span>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-box">
+                    <span class="number" id="seconds">00</span>
+                    <span class="label">SEGUNDOS</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="interaction-section">
+            <p class="interaction-title">CLIQUE PARA INTERAGIR:</p>
+            <div class="buttons-grid">
+                <a href="#" class="icon-button" onclick="openModal('igrejaModal'); return false;">
+                    <div class="icon-circle"><i class="fa-solid fa-church"></i></div>
+                    <span>LOCAL IGREJA</span>
+                </a>
+                <a href="#" class="icon-button" onclick="openModal('recepcaoModal'); return false;">
+                    <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                    <span>LOCAL RECEPÇÃO</span>
+                </a>
+                <a href="https://wa.me/5585992553461?text=Ol%C3%A1%21%20Com%20muita%20alegria%2C%20confirmo%20minha%20presen%C3%A7a%20no%20casamento%20de%20Lucas%20e%20Isabelle.%20Mal%20posso%20esperar%20para%20celebrar%20esse%20dia%20t%C3%A3o%20especial%20com%20voc%C3%AAs%21%20%F0%9F%8E%89%E2%9D%A4%EF%B8%8F" target="_blank" class="icon-button">
+                    <div class="icon-circle"><i class="fa-solid fa-user-check"></i></div>
+                    <span>CONFIRMAR PRESENÇA</span>
+                </a>
+                <a href="https://docs.google.com/spreadsheets/d/1NBtAnrqr2G2Qne4r4QJD0Sz2NCFwqlFLSBdGjnmidEU/edit?usp=sharing" target="_blank" class="icon-button">
+                    <div class="icon-circle"><i class="fa-solid fa-gift"></i></div>
+                    <span>LISTA DE PRESENTES</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modals -->
+    <div id="igrejaModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('igrejaModal')">&times;</span>
+            <h2>Local da Igreja</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.861933970464!2d-38.56522832415476!3d-3.8398013437507927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c751f0dd018ca1%3A0x974608231ff89515!2sCapela%20Cristo%20Ressuscitado!5e0!3m2!1spt-BR!2sbr!4v1781655214483!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="recepcaoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('recepcaoModal')">&times;</span>
+            <h2>Local da Recepção</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.799804161899!2d-38.47536492415454!3d-3.853101543821019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c745e04e2997b1%3A0x5afce57d53b85c9b!2sHoly%20Salt%20Reserva%20-%20Restaurante%20Fortaleza%20e%20Eus%C3%A9bio!5e0!3m2!1spt-BR!2sbr!4v1781655300036!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
