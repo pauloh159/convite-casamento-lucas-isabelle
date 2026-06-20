@@ -319,3 +319,121 @@ header {
     height: 100%;
     border: 0;
 }
+
+/* Gift Modal Styles */
+.gift-options {
+    padding: 10px 0;
+}
+
+.gift-options p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.btn-action {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-action:hover {
+    background-color: var(--accent-color);
+}
+
+.btn-action i {
+    margin-right: 8px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 25px 0;
+    color: #aaa;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divider span {
+    padding: 0 10px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.pix-container {
+    background-color: #f5f8fa;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed #ccc;
+}
+
+.pix-container h3 {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.pix-container p {
+    margin-bottom: 15px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.pix-key-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.pix-key-box span {
+    font-weight: bold;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+.btn-copy {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background-color 0.3s;
+}
+
+.btn-copy:hover {
+    background-color: var(--primary-color);
+}
+
+.btn-copy i {
+    margin-right: 5px;
+}
+
+.copy-feedback {
+    display: none;
+    color: #28a745;
+    font-size: 0.8rem;
+    font-weight: 500;
+}

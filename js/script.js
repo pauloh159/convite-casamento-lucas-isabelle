@@ -50,3 +50,38 @@ window.onclick = function(event) {
         event.target.style.display = "none";
     }
 }
+
+// Copiar chave PIX
+function copyPix() {
+    const pixKey = document.getElementById("pixKey").innerText;
+    
+    // Método moderno de copiar para a área de transferência
+    navigator.clipboard.writeText(pixKey).then(() => {
+        const feedback = document.getElementById("copyFeedback");
+        feedback.style.display = "block";
+        
+        // Esconder mensagem após 3 segundos
+        setTimeout(() => {
+            feedback.style.display = "none";
+        }, 3000);
+    }).catch(err => {
+        console.error('Falha ao copiar texto: ', err);
+        // Fallback para navegadores mais antigos caso necessário
+        const textArea = document.createElement("textarea");
+        textArea.value = pixKey;
+        document.body.appendChild(textArea);
+        textArea.select();
+        try {
+            document.execCommand('copy');
+            const feedback = document.getElementById("copyFeedback");
+            feedback.style.display = "block";
+            setTimeout(() => {
+                feedback.style.display = "none";
+            }, 3000);
+        } catch (err) {
+            console.error('Fallback falhou: ', err);
+            alert("Não foi possível copiar a chave. Por favor, selecione e copie manualmente.");
+        }
+        document.body.removeChild(textArea);
+    });
+}
